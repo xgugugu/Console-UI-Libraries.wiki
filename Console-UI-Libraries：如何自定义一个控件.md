@@ -1,5 +1,6 @@
-**Console-UI-Libraries最大的好处，就是基于`basic_controls`类，任何你想要的控件都可以自定义！！
-教程如下：**
+**Console-UI-Libraries最大的好处，就是基于`basic_controls`类，任何你想要的控件都可以自定义！！**
+
+**教程如下：**
 
 ***
 一个典型的控件，如文本(text)控件，应该具有如下基本格式：
