@@ -1,7 +1,7 @@
 
 ***
 
-## 方法一：使用基类`Controls::basic_controls`创建新控件
+## 方法一：使用基类`Controls::basic_controls`创建新控件（`controls.hpp`）
 
 一个典型的控件，如文本(text)控件，应该具有如下基本格式：
 
@@ -24,7 +24,7 @@
 
 ***
 
-## 方法二：使用类模板`Controls::Custom`自定义输出及事件处理
+## 方法二：使用类模板`Controls::Custom`自定义输出及事件处理（`custom.hpp`）
 > **本方法仅在`#3`及以后的版本中受到支持**
 
 **使用方法：**
